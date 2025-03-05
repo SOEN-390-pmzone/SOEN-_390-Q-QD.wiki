@@ -22,7 +22,7 @@ All GIFs are linked to their respective AT.
 ## US-1
 Links to [AT-1](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/93).
 
-![at-1](https://github.com/user-attachments/assets/b68a5d2d-d469-40ad-8137-e4439675cabb)
+![at-1](https://github.com/user-attachments/assets/f2e1bd96-026d-4b2a-84ef-52b524e381e9)
 
 
 ## US-2
@@ -34,7 +34,7 @@ Links to [AT-2](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/94).
 ## US-3
 Links to [AT-3](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/95).
 
-![at-3](https://github.com/user-attachments/assets/686ea2d8-bc25-4d58-a101-2d2a7793e01b)
+![at-3](https://github.com/user-attachments/assets/e40ea0c3-d6a9-4f5c-8147-6f6a3e9cb87a)
 
 
 ## US-4
@@ -46,7 +46,7 @@ Links to [AT-4](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/96).
 ## US-5
 Links to [AT-5](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/97).
 
-![at-5](https://github.com/user-attachments/assets/91c83286-3366-4b2b-bdfe-d94b5e1530c4)
+![at-5](https://github.com/user-attachments/assets/4af7c390-8859-428c-8f9a-f1b0983e25b0)
 
 
 ## US-6
