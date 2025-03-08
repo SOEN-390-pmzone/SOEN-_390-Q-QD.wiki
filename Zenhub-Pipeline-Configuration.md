@@ -1,4 +1,4 @@
-# This is how our Zenhub workflow is looking like: 
+# This is how our Zenhub workflow looks like: 
 
 - Sprint Backlog: Anything that we're working on right now
 
