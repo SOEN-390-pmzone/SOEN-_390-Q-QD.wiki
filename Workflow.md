@@ -19,6 +19,7 @@ bugfix/US-user_story_number-fix-title-given
 The project development follows a methodology based off of the [Gitflow workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow).
 The branch-naming conventions follows a similar structure defined in [this Medium blog post](https://medium.com/@abhay.pixolo/naming-conventions-for-git-branches-a-cheatsheet-8549feca2534).
 
+
 # Commits
 The main commits used are:
 - `feat`
@@ -49,3 +50,33 @@ Closes <issue code here>
 ```
 
 Loosely based off of the methodology defined in [this freeCodeCamp blog post](https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages).
+
+
+# Using `npm ci`
+It was found that using constantly using `npm install` would drastically change the `package-lock.json` file and make the merge conflict resolution drawn-out and tedious. The benefit of this command is that package dependencies will be updated while excluding `package-lock.json`.
+
+Refer to issue [#155](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/pull/155)
+
+
+# Missing API Keys while Running Maestro Flows in an AVD
+It is possible for the Android Virtual Device (AVD) to return an error regarding the API keys and the `AndroidManifest.xml` file when running a Maestro flow. The solution is the following (assuming an existing `android` folder has been generated with the `npx expo run:android` command:
+
+1. Add the following line within the `android/app/build.gradle` file:
+```
+defaultConfig {
+  ...
+  manifestPlaceholders = [GOOGLE_MAPS_API_KEY: "$process.env.EXPO_PUBLIC_GOOGLE_MAPS_API_KEY"]
+}
+```
+
+2. Add the following line within the `android/app/src/main/AndroidManifest.xml` file:
+```
+<application android:name=...>
+  ...
+  <meta-data android:name="com.google.android.geo.API_KEY" android:value="${GOOGLE_MAPS_API_KEY}"/>
+</application>
+```
+
+3. Rerun the Maestro flow from the terminal.
+
+Refer to this [Stack Overflow thread](https://stackoverflow.com/a/58914729)
