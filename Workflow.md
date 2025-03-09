@@ -93,9 +93,14 @@ defaultConfig {
 
 # Maestro Testing
 
-[Installation instructions](https://docs.maestro.dev/getting-started/installing-maestro)
+Once Maestro is [installed](https://docs.maestro.dev/getting-started/installing-maestro), follow these instructions:
 
-Run the following command in the working directory to run a Maestro flow:
+1. Start an AVD from Android Studio
+> this step can be skipped, but it will take longer for the application to display in the AVD
+
+2. Run the application in the working directory with `npx expo start`. Press `A` when prompted to open the app within the AVD
+
+3. Run the following command in the working directory to run a Maestro flow:
 ```
 maestro test path/to/flow.yaml
 ```
