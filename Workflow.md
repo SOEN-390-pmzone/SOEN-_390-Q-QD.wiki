@@ -58,8 +58,31 @@ It was found that using constantly using `npm install` would drastically change 
 Refer to issue [#155](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/pull/155)
 
 
-# Missing API Keys while Running Maestro Flows in an AVD
-It is possible for the Android Virtual Device (AVD) to return an error regarding the API keys and the `AndroidManifest.xml` file when running a Maestro flow. The solution is the following (assuming an existing `android` folder has been generated with the `npx expo run:android` command:
+# Maestro Testing
+We use the Maestro testing framework for the end-to-end (E2E) testing and the acceptance test (AT) GIFs. Because the development team uses both macOS and Windows, we agreed on using an Android Virtual Device (AVD) for acceptance testing.
+
+## Setting Up Maestro
+1. [Install Android Studio](https://developer.android.com/studio)
+
+2. [Set up the AVD](https://docs.expo.dev/workflow/android-studio-emulator/#set-up-an-emulator)
+
+3. [Install Maestro](https://docs.maestro.dev/getting-started/installing-maestro)
+
+4. Run `npx expo run:android` within the working directory of the application to rebuild the `android` folder
+> this step can be skipped if there are no issues with the `android` folder
+
+5. Start an AVD from Android Studio. Then, run `npx expo start` in the terminal. When prompted, press `A` to open the app within the AVD
+
+
+Run the following command in the working directory to  run a Maestro flow:
+```
+maestro test path/to/flow.yaml
+```
+
+Refer to the [list of commands from the Maestro API](https://docs.maestro.dev/api-reference/commands) when writing a new flow.
+
+## Missing API Keys while Running Maestro Flows in an AVD
+It is possible for the AVD to return an error regarding the API keys and the `AndroidManifest.xml` file when running a Maestro flow. The solution is the following (assuming an existing `android` folder has been generated with the `npx expo run:android` command:
 
 1. Add the following line within the `android/app/build.gradle` file:
 ```
