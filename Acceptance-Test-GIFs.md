@@ -34,7 +34,7 @@ Links to [AT-2](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/94).
 ## US-3
 Links to [AT-3](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/95).
 
-![at-3](https://github.com/user-attachments/assets/e40ea0c3-d6a9-4f5c-8147-6f6a3e9cb87a)
+![at-3](https://github.com/user-attachments/assets/c374b315-26c1-4ff3-8a98-72cde7d581cf)
 
 
 ## US-4
