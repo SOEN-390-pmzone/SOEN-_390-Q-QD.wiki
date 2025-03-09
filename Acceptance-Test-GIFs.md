@@ -63,7 +63,8 @@ Links to [AT-7](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/149).
 ## US-8
 Links to [AT-8](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/150).
 
-(GIF goes here)
+![at-8](https://github.com/user-attachments/assets/d7e42f29-49ab-4c0e-9e9f-9e18c1e8705f)
+
 
 ## US-9
 Links to [AT-9](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/152).
