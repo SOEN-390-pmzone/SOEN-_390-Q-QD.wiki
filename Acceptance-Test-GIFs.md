@@ -79,4 +79,4 @@ Links to [AT-10](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/153).
 ## US-11
 Links to [AT-11](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/154).
 
-![at-11](https://github.com/user-attachments/assets/0737b457-7e5e-448c-ba8d-ab1e5740ce45)
+![at-11](https://github.com/user-attachments/assets/869cd875-e2aa-40a2-8c8f-cf2625d486d8)
