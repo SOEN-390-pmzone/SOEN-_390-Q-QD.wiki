@@ -76,7 +76,8 @@ Links to [AT-9](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/152).
 ## US-10
 Links to [AT-10](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/153).
 
-A demo of the functionality can be found in the [PR for US-10](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/pull/147).
+![at-10](https://github.com/user-attachments/assets/3df30c24-3cd7-401d-8ce2-ec966bec889c)
+
 
 ## US-11
 Links to [AT-11](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/154).
