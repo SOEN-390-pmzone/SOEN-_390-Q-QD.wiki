@@ -86,15 +86,15 @@ Links to [AT-11](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/154).
 
 
 ## US-16
-Links to [AT-16]().
+Links to [AT-16](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/168).
 
 
 
 ## US-17
-Links to [AT-17]().
+Links to [AT-17](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/169).
 
 
 
 ## US-20
-Links to [AT-20]().
+Links to [AT-20](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/170).
 
