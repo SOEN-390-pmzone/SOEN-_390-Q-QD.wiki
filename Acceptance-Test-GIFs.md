@@ -18,6 +18,13 @@ All GIFs are linked to their respective AT.
 - [US-10: Choose Mode of Transportation](#us-10)
 - [US-11: Display Concordia Shuttle Service Times](#us-11)
 
+**Indoor directions**
+- [US-16: Be able to locate rooms (start or destination points) in the Indoor maps for a specific floor, in a specific building](#us-16)
+- [US-17: Show shortest path directions on a floor](#us-17)
+- [US-19: Highlight indoor points of interest (washrooms, water fountains, stairs, elevators)](#us-19)
+- [US-20: Be able to show directions between rooms in different floors](#us-20)
+- [US-21: Building-to-Building Navigation through the tunnel](#us-21)
+
 
 ## US-1
 Links to [AT-1](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/93).
@@ -92,6 +99,11 @@ Links to [AT-16](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/168).
 
 ## US-17
 Links to [AT-17](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/169).
+
+
+
+## US-19
+Links to [AT-19](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/177).
 
 
 
