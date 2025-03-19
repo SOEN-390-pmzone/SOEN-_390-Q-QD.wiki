@@ -65,10 +65,13 @@ Android Studio allows our developers working with macOS to verify that all compo
 
 2. [Set up the AVD](https://docs.expo.dev/workflow/android-studio-emulator/#set-up-an-emulator)
 
-3. Run `npx expo run:android` within the working directory of the application to rebuild the `android` folder
-> this step can be skipped if there are no issues with the `android` folder
+3. Within the working directory of the application, build the `android` folder with:
+```
+npx expo run:android
+```
+> Note: [Java 17](https://www.oracle.com/java/technologies/javase/jdk17-0-13-later-archive-downloads.html) or [greater](https://www.oracle.com/java/technologies/downloads/) is required
 
-## Missing API Keys while Running Maestro Flows in an AVD
+## Missing API Keys while Running in an AVD
 The AVD will return an error regarding the API keys and the `AndroidManifest.xml` file when running the application on an AVD. The solution based off of a [Stack Overflow thread](https://stackoverflow.com/a/58914729) is the following:
 
 4. Add the following line within the `android/app/build.gradle` file:
