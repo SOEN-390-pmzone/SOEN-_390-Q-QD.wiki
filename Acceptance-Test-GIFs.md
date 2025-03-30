@@ -112,6 +112,7 @@ Links to [AT-19](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/177).
 ## US-20
 Links to [AT-20](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/170).
 
+![at-20](https://github.com/user-attachments/assets/f9b683d3-591c-40f8-a9b4-0c03b4d8ebd7)
 
 
 ## US-21
