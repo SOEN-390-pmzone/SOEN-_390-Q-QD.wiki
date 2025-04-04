@@ -22,6 +22,6 @@ The solution we chose was the Nearest Neighbor Algorithm. It is guaranteed to fi
 
 The key benefit is speed. It provides a solution in polynomial time (typically O(n^2)), which is a significant improvement over the exponential time required for algorithms that guarantee optimality for this NP-hard problem.
 
-The trade-off is that Nearest Neighbor does not guarantee optimality. The path it finds is often a reasonable approximation but might not be the shortest possible route. Given the constraints and the prior issues with LLM reliability, this solution provides a practical balance between solution quality and computational cost.
+The trade-off is that Nearest Neighbor does not guarantee optimality. The path it finds is often a reasonable approximation but might not be the shortest possible route. This optimal path guaranteed to be at most log(n) times longer than the optimal path. Given the constraints and the prior issues with LLM reliability, this solution provides a practical balance between solution quality and computational cost. We also explored other algorithms such as Christofides which had a linear ratio for how much worse it can be than the optimal solution. However, the solution would be found in cubic time O(n^3). This is still an acceptable solution; however, we ended up opting for NN
 
 <img src="https://github.com/user-attachments/assets/33dc0193-7494-4e34-bcbe-2cc784dc8c80" alt="Untitled diagram-2025-04-04-043604" width="500">
