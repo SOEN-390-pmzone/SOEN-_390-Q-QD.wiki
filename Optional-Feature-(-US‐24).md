@@ -8,7 +8,6 @@ This component is divided in multiple UI components and uses 2 custoom hook.
 ![390JourneyOptimize drawio](https://github.com/user-attachments/assets/48666111-9555-4d34-8e58-a0cee5b1da19)
 ## JourneyPlanner Screen
 
-## JourneyPlanner Screen
 
 | Screenshot 1 | Screenshot 2 |
 |---|---|
