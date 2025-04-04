@@ -18,12 +18,26 @@ All GIFs are linked to their respective AT.
 - [US-10: Choose Mode of Transportation](#us-10)
 - [US-11: Display Concordia Shuttle Service Times](#us-11)
 
+**Directions to my next class**
+- [US-12: Connect to my System Calendar](#us-12)
+- [US-13: Be able to select among multiple calendars (assume the calendar includes my courses)](#us-13)
+- [US-14: Find the location of the classroom from the next (upcoming) Calendar Event](#us-14)
+- [US-15: Generate Outdoor and Indoor Directions](#us-15)
+
 **Indoor directions**
 - [US-16: Be able to locate rooms (start or destination points) in the Indoor maps for a specific floor, in a specific building](#us-16)
 - [US-17: Show shortest path directions on a floor](#us-17)
+- [US-18: Show directions for students with disabilities](#us-18)
 - [US-19: Highlight indoor points of interest (washrooms, water fountains, stairs, elevators)](#us-19)
 - [US-20: Be able to show directions between rooms in different floors](#us-20)
 - [US-21: Building-to-Building Navigation through the tunnel](#us-21)
+
+**Outdoor Points of Interest**
+- [US-22: Design and Implement the User Interface of the outdoor points of interest](#us-22)
+- [US-23: Show directions to a selected outdoor point of interest](#us-23)
+
+**Smart Planner (Optional Feature)**
+[US-24: Given a list of tasks make a plan with directions that minimizes the total walking time and exposure to outdoor weather](#us-24)
 
 
 ## US-1
@@ -92,6 +106,26 @@ Links to [AT-11](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/154).
 ![at-11](https://github.com/user-attachments/assets/210dd715-5092-403d-a698-5ce035f4ef9b)
 
 
+## US-12
+Links to AT-12.
+
+
+
+## US-13
+Links to AT-13.
+
+
+
+## US-14
+Links to AT-14.
+
+
+
+## US-15
+Links to AT-15.
+
+
+
 ## US-16
 Links to [AT-16](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/168).
 
@@ -102,6 +136,11 @@ Links to [AT-16](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/168).
 Links to [AT-17](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/169).
 
 ![at-17](https://github.com/user-attachments/assets/5bafcd1b-4064-4a66-a684-1f277f8b0af7)
+
+
+## US-18
+Links to AT-18.
+
 
 
 ## US-19
@@ -117,4 +156,19 @@ Links to [AT-20](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/170).
 
 ## US-21
 Links to [AT-21](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/171).
+
+
+
+## US-22
+Links to AT-22.
+
+
+
+## US-23
+Links to AT-23.
+
+
+
+## US-24
+Links to AT-24.
 
