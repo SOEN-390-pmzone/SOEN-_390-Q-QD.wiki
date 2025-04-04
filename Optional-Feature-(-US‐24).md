@@ -12,3 +12,7 @@ This component is divided in multiple UI components and uses 2 custoom hook.
 | Screenshot 1 | Screenshot 2 |
 |---|---|
 | ![Screenshot_20250403-213805](https://github.com/user-attachments/assets/6dd953ed-afb0-49de-92e6-fdb2c049eed9) | ![Screenshot_20250403-213809](https://github.com/user-attachments/assets/e7ae4667-bdf0-4ee9-9379-06be3c29d5c2) |
+
+## Nearest Neighbor Algorithm for TSP
+
+![Untitled diagram-2025-04-04-043604](https://github.com/user-attachments/assets/33dc0193-7494-4e34-bcbe-2cc784dc8c80)
