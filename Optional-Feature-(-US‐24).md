@@ -119,4 +119,6 @@ A corresponding test suite validates these scenarios automatically.
 
 *This test snapshot validates the correct path is found*
 
+## Distance Function and Route Strategy Design Pattern
+
 ---
