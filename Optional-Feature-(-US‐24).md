@@ -116,6 +116,7 @@ We designed tests covering different spatial arrangements of points:
 A corresponding test suite validates these scenarios automatically.
 
 <img src="https://github.com/user-attachments/assets/5e46c410-60e1-4048-b5b7-02dccb6e710a" alt="Screenshot of Test Suite Results" width="500">
+
 *This test snapshot validates the correct path is found*
 
 ---
