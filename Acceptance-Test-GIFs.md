@@ -37,6 +37,7 @@ All GIFs are linked to their respective AT.
 - [US-23: Show directions to a selected outdoor point of interest](#us-23)
 
 **Smart Planner (Optional Feature)**
+
 [US-24: Given a list of tasks make a plan with directions that minimizes the total walking time and exposure to outdoor weather](#us-24)
 
 
