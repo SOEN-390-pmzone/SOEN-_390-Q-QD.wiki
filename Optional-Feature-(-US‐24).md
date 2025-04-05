@@ -119,8 +119,90 @@ A corresponding test suite validates these scenarios automatically.
 
 *This test snapshot validates the correct path is found*
 
-## Distance Function and Route Strategy Design Pattern
-![DecoratorandStrategy drawio (2)](https://github.com/user-attachments/assets/b273f8b9-8dea-4ce6-aa98-207b8477111b)
+## Distance Calculation Architecture
+
+Calculating the distance between any two points is fundamental for the Nearest Neighbor algorithm. Given the diverse location types within the campus environment (indoor rooms, outdoor points, different buildings, different floors), a robust and maintainable approach is essential.
+
+### The Challenge: Handling Diverse Route Combinations
+
+The distance function must handle various scenarios seamlessly:
+* Room-to-Room (Same Floor, Same Building)
+* Room-to-Room (Different Floor, Same Building)
+* Room-to-Room (Different Building)
+* Room-to-Outdoor Location
+* Outdoor Location-to-Outdoor Location
+* And combinations thereof.
+
+Implementing this with simple conditional logic would lead to complex, hard-to-maintain code.
+
+### Solution: Combining Strategy and Decorator Patterns
+
+To manage this complexity effectively, we employ a combination of two core design patterns:
+
+1.  **Route Strategy Pattern:** Selects the overall calculation method based on the nature of the start and end points.
+2.  **Route Step Decorator Pattern:** Breaks down complex calculations into reusable, composable steps.
+
+---
+
+### Route Strategy Pattern
+
+**Purpose:** To define a family of algorithms (strategies) for calculating distance based on the high-level scenario and allow the system to select one dynamically at runtime.
+
+**Implementation:**
+We define distinct strategy classes, each responsible for a specific type of route calculation:
+* `OutdoorRouteStrategy`: Handles paths primarily between outdoor locations or building entrances.
+* `SameFloorSameBuildingRouteStrategy`: Handles paths within the same floor of a single building.
+* `DifferentFloorSameBuildingRouteStrategy`: Handles paths between different floors within the same building (involving stairs/elevators).
+* `MixedRouteStrategy`: Handles paths between buildings or between indoor and outdoor locations.
+
+The main distance function analyzes the start and end points and selects the appropriate strategy to execute.
+
+---
+
+### Route Step Decorator Pattern
+
+**Purpose:** To break down the potentially complex multi-step calculations within each strategy into smaller, independent, and reusable components (decorators). This avoids code duplication and enhances flexibility.
+
+**Motivation:**
+Many strategies share common calculation sub-steps. For example:
+* Calculating the path from a room to the nearest stair/elevator/exit.
+* Calculating the travel time/distance between building entrances (outdoor path).
+* Calculating the path from a building entrance to a specific room.
+
+**Implementation:**
+Each distinct calculation step is encapsulated in its own Decorator class. These decorators wrap a base distance calculation object or each other. A Strategy is then configured by composing a specific chain of these decorators.
+
+**Example (`DifferentFloorSameBuildingRouteStrategy` Composition):**
+Instead of one monolithic function, this strategy might be composed by applying decorators sequentially:
+
+1.  `CalculateRoomToVerticalTravelDecorator` (Path from start room to stairs/elevator)
+2.  `CalculateVerticalTravelDecorator` (Time/distance using stairs/elevator between floors)
+3.  `CalculateVerticalTravelToRoomDecorator` (Path from stairs/elevator on the destination floor to the end room)
+
+Similarly, a `MixedRouteStrategy` might combine:
+* `CalculateRoomToBuildingExitDecorator`
+* `CalculateOutdoorTravelDecorator` (using data possibly shared with `OutdoorRouteStrategy`)
+* `CalculateBuildingEntranceToRoomDecorator`
+
+This approach allows strategies to mix and match the necessary calculation steps dynamically.
+
+---
+
+### Benefits of this Combined Approach
+
+* **Flexibility & Scalability:** Easy to add new route types (Strategies) or new calculation steps (Decorators) without modifying existing, unrelated components (adheres to the Open/Closed Principle).
+* **Maintainability:** Logic for each specific step or overall strategy is isolated, making code easier to understand, test, and debug.
+* **Reusability:** Common calculation logic (e.g., outdoor pathfinding, indoor pathfinding to exit) is implemented once in a Decorator and reused by multiple Strategies.
+* **Readability:** The composition of decorators within a strategy clearly outlines the sequence of calculations being performed.
+
+---
+
+### Implementation Diagram
+
+This diagram illustrates how a context (e.g., the main distance service) uses the Strategy pattern to choose the overall approach (like `MixedRouteStrategy`), which in turn is composed of multiple Decorator steps to perform the detailed calculation.
+
+![Diagram illustrating Strategy and Decorator patterns for route calculation](https://github.com/user-attachments/assets/b273f8b9-8dea-4ce6-aa98-207b8477111b)
+* Strategy selects the method, Decorators build the steps*
 
 
 
