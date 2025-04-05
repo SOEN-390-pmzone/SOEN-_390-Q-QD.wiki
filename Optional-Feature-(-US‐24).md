@@ -202,8 +202,14 @@ This approach allows strategies to mix and match the necessary calculation steps
 This diagram illustrates how a context (e.g., the main distance service) uses the Strategy pattern to choose the overall approach (like `MixedRouteStrategy`), which in turn is composed of multiple Decorator steps to perform the detailed calculation.
 
 ![Diagram illustrating Strategy and Decorator patterns for route calculation](https://github.com/user-attachments/assets/b273f8b9-8dea-4ce6-aa98-207b8477111b)
-* Strategy selects the method, Decorators build the steps*
+*Strategy selects the method, Decorators build the steps*
 
 
 
 ---
+
+### Testing the different strategies
+
+In addition to individual unit tests, we validated each strategy's performance by testing it with multiple point sets. For instance, the video below illustrates a test of the `DifferentFloorSameBuilding` strategy. The input points are deliberately ordered to create a suboptimal sequence; however, the video clearly shows the system's ability to calculate and present the most efficient path.
+
+[See Video of this test at this Link](https://www.youtube.com/shorts/MYOAEnmjM-A)
