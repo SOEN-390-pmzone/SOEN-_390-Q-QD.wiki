@@ -120,5 +120,8 @@ A corresponding test suite validates these scenarios automatically.
 *This test snapshot validates the correct path is found*
 
 ## Distance Function and Route Strategy Design Pattern
+![DecoratorandStrategy drawio (2)](https://github.com/user-attachments/assets/b273f8b9-8dea-4ce6-aa98-207b8477111b)
+
+
 
 ---
