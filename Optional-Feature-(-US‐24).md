@@ -213,3 +213,29 @@ This diagram illustrates how a context (e.g., the main distance service) uses th
 In addition to individual unit tests, we validated each strategy's performance by testing it with multiple point sets. For instance, the video below illustrates a test of the `DifferentFloorSameBuilding` strategy. The input points are deliberately ordered to create a suboptimal sequence; however, the video clearly shows the system's ability to calculate and present the most efficient path.
 
 [See Video of this test at this Link](https://www.youtube.com/shorts/MYOAEnmjM-A)
+---
+### Bad Weather Implementation
+
+To provide navigation options suitable for inclement weather (e.g., snow, heavy rain, common in Montreal), the application allows users to prioritize indoor routes.
+
+**User Preference:**
+* A user setting allows selecting a preference for using indoor paths whenever feasible.
+
+**Implementation & Behavior:**
+* The `NavigationOrchestrator` component is responsible for adjusting the route based on this preference.
+* When the "prefer indoors" setting is enabled:
+    * The system identifies potential outdoor segments that can be bypassed using the campus tunnel network.
+    * The displayed navigation steps are modified, replacing relevant outdoor directions with instructions to use specific tunnel segments.
+    * These tunnel steps are typically indicated by a distinct icon in the UI.
+
+**Current Limitations:**
+Due to development time constraints, the current implementation has the following limitations:
+* **Non-Interactive Tunnel Steps:** Clicking the tunnel icon or the tunnel direction step in the UI does not trigger any action (e.g., it won't display a detailed tunnel map).
+* **Basic Guidance Only:** The system directs the user *to* use the tunnel but does not currently provide detailed indoor maps or turn-by-turn navigation *within* the tunnel system itself.
+* **Future Enhancement:** More extensive support, such as interactive tunnel maps and indoor routing, was considered but deferred.
+
+**Relevant UI:**
+*This image shows the general screen context where the preference might be set or routes displayed*
+Screenshot 1 | Screenshot 2
+|---|---|
+| <img src="https://github.com/user-attachments/assets/991ee196-47ef-4e8e-b00e-357d8e737ccf" alt="Screenshot_20250403-213805 - Task Selection View" width="300"> | <img src="https://github.com/user-attachments/assets/f0283171-3693-46dc-b5f2-171e285fe58d" alt="Screenshot_20250403-213809 - Optimized Path View" width="300"> |
