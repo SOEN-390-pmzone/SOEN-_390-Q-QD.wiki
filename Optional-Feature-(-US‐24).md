@@ -1,22 +1,22 @@
 # Journey Planner
 
-**The Journey Planner is the primary user interface for selecting tasks and optimizing the travel path between them.**
+## Architecture: Journey Planner Integration
 
----
+This section outlines how the Journey Planner feature integrates with the pre-existing Multistep Navigation system. The goal is to enable multi-stop journey planning while reusing the standard navigation components and maintaining a modular architecture through distinct layers.
 
-## Overview
+### Architecture Overview
 
-This feature allows users to input a list of desired tasks (locations). The system then calculates an efficient route connecting these locations, considering factors like minimizing travel distance, potentially factoring in preferences like staying covered from bad weather (as discussed in the algorithm section).
+The integration uses a three-layer approach for separation of concerns:
 
-The frontend involves several distinct UI components and leverages two custom hooks to manage state and logic.
+* **`Journey Planning Layer`**: Handles the UI for creating journeys and optimizing the sequence of stops (e.g., `JourneyPlannerScreen`, `JourneyOptimizerService`).
+* **`Navigation Orchestration Layer`**: Acts as an intermediary, translating the optimized multi-stop journey into standardized parameters the core navigation system understands (e.g., `NavigationOrchestrator`).
+* **`Navigation Execution Layer`**: The existing system that processes standardized navigation requests and displays turn-by-turn directions (e.g., `NavigationPlanService`, `MultistepNavigationScreen`).
 
-* **UI Components:** [`JourneyPlannerScreen`, `InputTypeSwitcher`,`AddressSelector`,`BuildingRoomSelector`,`GenerateButton`,`LocationList`,`LocationSection`,`LocationTitleInput`,`PreferencesSection`]
-* **Custom Hooks:** [`useJourneyPlanner`, `useBuildingRoomSelection`]
+### Integration Flow Diagram
 
-### Component Interaction Diagram
+The following diagram illustrates the sequence of interactions when navigating a planned journey:
 
-*This diagram shows the way the frontend components interact together*
-![Component Interaction Diagram](https://github.com/user-attachments/assets/f52c3cc1-4226-42c2-b578-425aba89a500)
+![mermaid-diagram-2025-04-06-063004](https://github.com/user-attachments/assets/57984622-c2eb-4857-9614-43240c8f6211)
 
 
 ---
@@ -239,3 +239,6 @@ Due to development time constraints, the current implementation has the followin
 Screenshot 1 | Screenshot 2
 |---|---|
 | <img src="https://github.com/user-attachments/assets/991ee196-47ef-4e8e-b00e-357d8e737ccf" alt="Screenshot_20250403-213805 - Task Selection View" width="300"> | <img src="https://github.com/user-attachments/assets/f0283171-3693-46dc-b5f2-171e285fe58d" alt="Screenshot_20250403-213809 - Optimized Path View" width="300"> |
+
+
+
