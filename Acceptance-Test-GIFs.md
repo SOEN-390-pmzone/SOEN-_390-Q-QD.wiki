@@ -117,12 +117,11 @@ Links to [AT-13](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/214).
 
 ![at-13](https://github.com/user-attachments/assets/eacb4732-8576-425c-a31d-868686269687)
 
-![at-14](https://github.com/user-attachments/assets/04df2bca-af0b-436c-b88d-c7e237146529)
-
 
 ## US-14
 Links to [AT-14](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/215).
 
+![at-14](https://github.com/user-attachments/assets/04df2bca-af0b-436c-b88d-c7e237146529)
 
 
 ## US-15
