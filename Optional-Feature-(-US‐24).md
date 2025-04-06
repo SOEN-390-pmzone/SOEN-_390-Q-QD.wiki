@@ -85,7 +85,7 @@ This Sequence diagram represents the use case: Find Optimal Path. In it, an user
 * This is a great example of **Reusability** since MultiStepNavigation was part of a different feature (User Story 15). Yet thanks to its modular interface, we can render it to display the navigation steps for each optimal step.
 
 ![Journey Optimization Sequence Diagram](https://github.com/user-attachments/assets/48666111-9555-4d34-8e58-a0cee5b1da19)
-
+*TO VIEW LARGER : Right click +Open in new Tab*
 
 ---
 
