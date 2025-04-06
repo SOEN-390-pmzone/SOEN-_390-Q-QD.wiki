@@ -30,7 +30,6 @@ All GIFs are linked to their respective AT.
 - [US-18: Show directions for students with disabilities](#us-18)
 - [US-19: Highlight indoor points of interest (washrooms, water fountains, stairs, elevators)](#us-19)
 - [US-20: Be able to show directions between rooms in different floors](#us-20)
-- [US-21: Building-to-Building Navigation through the tunnel](#us-21)
 
 **Outdoor Points of Interest**
 - [US-22: Design and Implement the User Interface of the outdoor points of interest](#us-22)
@@ -108,17 +107,17 @@ Links to [AT-11](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/154).
 
 
 ## US-12
-Links to AT-12.
+Links to [AT-12](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/213).
 
 
 
 ## US-13
-Links to AT-13.
+Links to [AT-13](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/214).
 
 
 
 ## US-14
-Links to AT-14.
+Links to [AT-14](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/215).
 
 
 
@@ -155,18 +154,14 @@ Links to [AT-20](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/170).
 ![at-20](https://github.com/user-attachments/assets/f9b683d3-591c-40f8-a9b4-0c03b4d8ebd7)
 
 
-## US-21
-Links to [AT-21](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/171).
-
-
 
 ## US-22
-Links to AT-22.
+Links to [AT-22](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/211).
 
 
 
 ## US-23
-Links to AT-23.
+Links to [AT-23](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/212).
 
 
 
