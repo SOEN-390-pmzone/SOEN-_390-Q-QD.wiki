@@ -175,4 +175,4 @@ Links to [AT-23](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/212).
 ## US-24
 Links to [AT-24](https://github.com/SOEN-390-pmzone/SOEN-_390-Q-QD/issues/247).
 
-https://www.kapwing.com/videos/67f345c240377fdd36fb2fc0
+[Link to GIF](https://www.kapwing.com/videos/67f345c240377fdd36fb2fc0)
